@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/golang-jwt/jwt/v5 v5.4.0
-	github.com/openshift-online/ocm-sdk-go v0.1.522
+	github.com/openshift-online/ocm-sdk-go v0.1.523
 )
 
 require (
@@ -24,12 +24,12 @@ require (
 	github.com/itchyny/timefmt-go v0.1.9 // indirect
 	github.com/lib/pq v1.12.3 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
-	github.com/onsi/ginkgo/v2 v2.40.1 // indirect
-	github.com/onsi/gomega v1.47.3 // indirect
-	github.com/pandatix/go-abnf v0.5.5 // indirect
+	github.com/onsi/ginkgo/v2 v2.40.2 // indirect
+	github.com/onsi/gomega v1.47.4 // indirect
+	github.com/pandatix/go-abnf v0.6.0 // indirect
 	github.com/prometheus/client_golang v1.25.0 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
-	github.com/prometheus/common v0.74.0 // indirect
+	github.com/prometheus/common v0.75.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/mod v0.44.0 // indirect
